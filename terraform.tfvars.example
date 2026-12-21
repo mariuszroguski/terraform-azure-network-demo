@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars only for a personal or approved non-production subscription.
+# Do not put company subscription IDs, credentials, or real network addresses in this project.
+
+location                  = "westeurope"
+resource_group_name       = "rg-terraform-network-demo"
+vnet_name                 = "vnet-terraform-demo"
+vnet_address_space        = "10.50.0.0/16"
+management_subnet_prefix  = "10.50.1.0/24"
+application_subnet_prefix = "10.50.2.0/24"
